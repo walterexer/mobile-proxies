@@ -14,7 +14,7 @@ export async function handleStartCommand(ctx) {
   const channelUrl = "t.me/flashproxies11";
   const targetUrl = "t.me/+LiZTmcPl0kcyNTI0";
 
-  // Welcome message with Markdown formatting
+  // Welcome message with Markdown formatting.
   const reply = `
 [
 Finding legit bank logs is not luck. Cashing it out is skill. Our channel is where you learn that skill. 
