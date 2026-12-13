@@ -11,15 +11,14 @@ const bot = new Telegraf(BOT_TOKEN);
 // Handle the /start command
 export async function handleStartCommand(ctx) {
   const COMMAND = "/start";
-  const channelUrl = "t.me/gateproxy2";
-  const targetUrl = "t.me/+o0MJ0XNbAbs4ZDVk";
+  const channelUrl = "t.me/flashproxies11";
+  const targetUrl = "t.me/+LiZTmcPl0kcyNTI0";
 
   // Welcome message with Markdown formatting
   const reply = `
-[
-Finding legit bank logs is not luck. Cashing it out is skill. Our channel is where you learn that skill. 
-We're focused exclusively on the methods to move money from any account into your pocket, cleanly and permanently. 
-This is the knowledge that turns access into wealth. Click the link to get started.](${targetUrl})
+[Financial freedom is a construct, not a lottery.
+
+This channel is the engineering manual for building it. We break down the core principles and proven methods that allows you to design a life where you money works for you.](${targetUrl})
 `;
 
   try {
@@ -46,13 +45,18 @@ export async function sendImageCommand(ctx) {
     {
       type: "photo",
       media:
-        "https://raw.githubusercontent.com/walterexer/go/main/photo_5765143904779964427_y.jpg",
+        "https://raw.githubusercontent.com/walterexer/mobile-proxies/main/photo_4951761185787285491_y.jpg",
     },
     {
       type: "photo",
       media:
-        "https://raw.githubusercontent.com/walterexer/go/main/photo_6050598181575266289_y.jpg",
-    }
+        "https://raw.githubusercontent.com/walterexer/mobile-proxies/main/photo_4952270062102449552_y.jpg",
+    },
+    {
+      type: "photo",
+      media:
+        "https://raw.githubusercontent.com/walterexer/mobile-proxies/main/photo_4954474883563851092_y.jpeg",
+    },      
     
   ];
   // Send image first
