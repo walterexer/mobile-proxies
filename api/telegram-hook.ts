@@ -46,12 +46,17 @@ export async function sendImageCommand(ctx) {
     {
       type: "photo",
       media:
-        "https://raw.githubusercontent.com/walterexer/go/main/photo_5765143904779964427_y.jpg",
+        "https://raw.githubusercontent.com/walterexer/mobile-proxies/main/photo_4951761185787285491_y.jpg",
     },
     {
       type: "photo",
       media:
-        "https://raw.githubusercontent.com/walterexer/go/main/photo_6050598181575266289_y.jpg",
+        "https://raw.githubusercontent.com/walterexer/mobile-proxies/main/photo_4952270062102449552_y.jpg",
+    },
+    {
+      type: "photo",
+      media:
+        "https://raw.githubusercontent.com/walterexer/mobile-proxies/main/photo_4954474883563851092_y.jpeg",
     }
     
   ];
